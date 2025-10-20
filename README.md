@@ -6,11 +6,12 @@
 
 #### Setup Video
 
-- [Final Code Setup video]()
+- [Final Code Setup video](https://youtu.be/YMESzVrs41E?si=hIMLUnT-IFFZ_wr4)
 
 Create & Deploy a Solana Multi-Currency ICO DApp | Accept USDT & SOL Payments | Rust + Anchor + Next.js + Web3.js
 
 In this solana dapp, we’ll build and deploy a Solana Multi-Currency ICO DApp that allows users to buy tokens using USDT and SOL directly on the blockchain. 🚀
+
 You’ll learn how to create and manage an ICO smart contract using Rust and Anchor, connect it to a Next.js frontend, and integrate Web3.js for wallet transactions. Perfect for developers looking to build advanced Solana payment systems and decentralized token sale platforms.
 
 💡 What you’ll learn:
